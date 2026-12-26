@@ -23,9 +23,9 @@ flutter run
 
 - **One logical change per commit.** Project setup, the design system, each new screen, each new service,
   each docs update: separate commits. Never bundle unrelated work.
-- Commit subjects are plain words, never with a prefix (`feat:`, `fix:`, `chore:`, `docs:`…), version changes included:
-  "add the evening reminder", "bump version to 1.0.1+7". Imperative, lowercase, ≤ 72 chars. Add a short body when the
-  "why" is not obvious.
+- Commit subjects are plain words, never `feat:`, `fix:`, `chore:`, `docs:`…: "add the evening reminder". Imperative,
+  lowercase, ≤ 72 chars. Add a short body when the "why" is not obvious. A version change starts with the app version,
+  then what's in it: "App 1.0.2: new widget and calmer popups".
 - **No `Co-Authored-By` trailers or any AI attribution** in commit messages or PR bodies.
 - Never commit secrets: API keys go in `--dart-define` / a gitignored `.env`, never in source.
 - Never commit real bank SMS. Test fixtures must be anonymised (fake account numbers, fake names).
