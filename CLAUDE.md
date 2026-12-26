@@ -23,8 +23,10 @@ flutter run
 
 - **One logical change per commit.** Project setup, the design system, each new screen, each new service,
   each docs update: separate commits. Never bundle unrelated work.
-- Conventional commit subjects: `feat:`, `fix:`, `refactor:`, `docs:`, `test:`, `chore:`, `style:`.
-  Imperative, lowercase, ≤ 72 chars. Add a short body when the "why" is not obvious.
+- Commit subjects are plain words with no `feat:`/`fix:`/`docs:` prefix: "add the evening reminder". Imperative,
+  lowercase, ≤ 72 chars. Add a short body when the "why" is not obvious. Only two kinds take a prefix: app version
+  changes (`chore: bump version to 1.0.1+7`) and important changes that should stand out in the history, such as a
+  security or data-loss fix or a database migration.
 - **No `Co-Authored-By` trailers or any AI attribution** in commit messages or PR bodies.
 - Never commit secrets: API keys go in `--dart-define` / a gitignored `.env`, never in source.
 - Never commit real bank SMS. Test fixtures must be anonymised (fake account numbers, fake names).
@@ -167,6 +169,6 @@ flutter run
 ## Keeping docs current
 
 - Changing product scope, screens, or the design system → update `docs/BUILD_PLAN.md` in the same commit
-  (or a `docs:` commit right after) and note what changed.
+  (or a separate docs commit right after) and note what changed.
 - Adding a folder, layer, or package → update `docs/ARCHITECTURE.md`.
 - Finishing a build-order milestone → tick it in the "Status" section of `docs/ARCHITECTURE.md`.
